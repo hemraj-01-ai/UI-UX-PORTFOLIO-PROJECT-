@@ -1,0 +1,6 @@
+{
+  "name": "Engineering & Data Science Portfolio",
+  "description": "An interactive 3D hardcover book portfolio dossier featuring animated multi-part volumes, custom ambient backgrounds, curated color themes, and full editorial case studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
